@@ -1,0 +1,23 @@
+# 编译产物
+*.ko
+*.o
+*.mod
+*.mod.c
+*.order
+*.symvers
+.tmp_versions/
+Module.symvers
+modules.order
+
+# 大文件 / 模型（可选上传）
+*.onnx
+eng.traineddata
+
+# 图片测试输出
+roi_*.jpg
+new_roi_*.jpg
+video_frame.jpg
+
+# Python 缓存
+__pycache__/
+*.pyc
